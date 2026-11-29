@@ -1,0 +1,3 @@
+[submodule "clinic"]
+	path = clinic
+	url = https://github.com/s27315/assignment-webtech.git
